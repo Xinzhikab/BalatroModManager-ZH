@@ -1,11 +1,19 @@
 # Balatro Mod 管理器 · 中文版
 
+![界面截图](docs/screenshot-main.jpg)
+
 [skyline69/balatro-mod-manager](https://github.com/skyline69/balatro-mod-manager) v0.4.1 的汉化分支。
 上游 2026-09-29 已归档停更、官方后端 `api-bmi.dasguney.com` 已停服，本分支做了三件事：
 
 1. **界面汉化** + 像素中文字体
 2. **接 Thunderstore 作为 mod 源**（替代已停服的官方后端）
 3. **简介实时机翻**（打开哪个翻哪个，不预翻）
+
+## 下载
+
+[**⬇ 下载最新版**](https://github.com/Xinzhikab/BalatroModManager-ZH/releases/latest)（10.4 MB）
+
+解压后双击 `启动.bat` 或 `BMM.exe`。
 
 ## 快速开始
 
