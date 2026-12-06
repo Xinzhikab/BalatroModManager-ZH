@@ -1,0 +1,4 @@
+#!/bin/sh
+# flatpak-builder invokes appstream-compose with options not supported by
+# appstreamcli on Ubuntu 22.04; for CI bundling, a no-op is sufficient.
+exit 0

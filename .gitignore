@@ -1,0 +1,38 @@
+# ── 构建产物（3 GB，不入库）──
+src/bmm-fork/target/
+src/bmm-fork/node_modules/
+src/bmm-fork/build/
+src/bmm-fork/.svelte-kit/
+src/bmm-fork/package-lock.json
+
+# ── 交付物（25 MB 的 exe，用 Releases 分发而不是 git）──
+dist/BMM.exe
+dist/*.exe
+dist/*.msi
+dist/*.zip
+
+# ── 索引数据 ──
+# server/index 有 409 个 mod 的 meta/description/缩略图，共 133 MB。
+# 这些是上游数据，不该进 git；需要时用 server/build_ts_catalog.py 重新生成。
+server/index/
+server/catalog.json
+server/ts_balatro.json
+server/awesome_en.md
+server/awesome_zh.md
+server/ts_zh_cache.json
+server/title_cache.json
+
+# ── 运行时缓存 ──
+__pycache__/
+*.pyc
+
+# ── 编辑器 / 系统 ──
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# ── 临时脚本 ──
+tools/_*.py
+tools/_*.ps1

@@ -1,0 +1,415 @@
+{
+ "unique": [
+  "1. 在 Steam 库里右键 Balatro → 属性。",
+  "3. 粘贴上面那行 WINEDLLOVERRIDES 命令。",
+  "BMM 是什么？",
+  "Balatro Mod Manager 有新版本可用。",
+  "Balatro Mod 管理器",
+  "Balatro Mod 管理器加载失败，通常是旧版本残留的缓存数据导致的。",
+  "Balatro 装在哪？",
+  "Efe/Skyline — BMM 作者",
+  "Linux Steam 启动命令：",
+  "Linux 前缀（例如 proton、protontricks-launch）",
+  "Steam 仍未运行！",
+  "Steam 启动选项菜单",
+  "Steam 没有运行，确定继续吗？",
+  "Windows Defender 可能会删掉注入器 DLL。要避免这种情况：",
+  "mod 兼容性检查",
+  "mod 文件拖放区",
+  "mod 由第三方开发者制作和维护。虽然目录经过整理，但我们无法保证它们的安全性。请只在你信任来源的情况下安装。",
+  "临时关闭实时保护（Windows 稍后会自动重新开启）。",
+  "关于 Balatro Mod Manager",
+  "创建备份，保存当前的 mod 配置。",
+  "助手会帮你准备好 mod 目录的投稿内容。",
+  "卸载选中的 mod",
+  "启用 Discord 状态显示",
+  "启用 Lovely 控制台",
+  "启用一个隐藏的 Lovely 助手，在 mod 加载前做兼容性检查。",
+  "在 Discord 中显示你的 Balatro 动态，包括当前状态和 mod 管理器使用情况。",
+  "在 Ko-fi 上支持作者",
+  "在 Linux 上必须通过 Steam 启动 Balatro。点击下方设置 Steam 路径。",
+  "在 Steam 库中打开 Balatro 属性",
+  "填写你的 mod 信息（名称、作者、仓库地址等）。",
+  "复制 Balatro 路径",
+  "已安装的 mod 不受影响，只会清掉缓存的目录数据和缩略图。",
+  "帮助改进 BMM。不会收集个人数据，数据存放在我们自己的服务器上，随时可以关闭。",
+  "当前版本：v0.4.1",
+  "恢复前会自动备份你当前的 mod。",
+  "想让你的 mod 出现在管理器里？投稿助手会带你一步步把它加进 mod 目录，不用碰 git，也不用手写配置。",
+  "打开 Windows 安全中心 → 病毒和威胁防护 → 管理设置。",
+  "打开 mod 文件夹",
+  "打开 mod 目录",
+  "打开系统里存放 mod 的文件夹。",
+  "把 Balatro 游戏目录加入排除项。",
+  "把 mod 文件拖到这里",
+  "投稿 mod",
+  "报告会包含 mod 管理器的日志和最基本的硬件信息，用于排查问题。",
+  "拖入 ZIP、TAR、TAR.GZ 或 RAR 文件即可安装 mod",
+  "搜索 mod…（作者或标题）",
+  "更新 Linux 前缀",
+  "未加载到目录 mod。",
+  "未检测到 Lovely",
+  "未检测到 Lovely 注入器。mod 需要 Lovely 才能加载。",
+  "本地 mod",
+  "查看 mod 目录仓库",
+  "欢迎使用 Balatro Mod 管理器",
+  "正在安装 mod…",
+  "此 mod 已从远程目录移除，但仍安装在本地，随时可以卸载。",
+  "此 mod 需要以下尚未安装的依赖：",
+  "移除 mod",
+  "维护者审核通过后，你的 mod 就会出现在 BMM 里。",
+  "设置 WINEDLLOVERRIDES 启动选项",
+  "访问 Wiki",
+  "调整 mod 卡片的显示大小。卡片越小，每行能放越多。",
+  "轻松安装与管理 mod",
+  "还没有安装任何 mod。",
+  "这个合集还没有 mod。",
+  "选择 Balatro 路径",
+  "选择一个合集查看其中的 mod。",
+  "重置失败。请关闭程序，手动删除配置目录下的 Balatro 文件夹。"
+ ],
+ "per_file": {
+  "components/BackupsPanel.svelte": [
+   [
+    "text",
+    "创建备份，保存当前的 mod 配置。"
+   ]
+  ],
+  "components/BalatroPicker.svelte": [
+   [
+    "text",
+    "Balatro 装在哪？"
+   ],
+   [
+    "text",
+    "选择 Balatro 路径"
+   ]
+  ],
+  "components/BulkActionBar.svelte": [
+   [
+    "title",
+    "卸载选中的 mod"
+   ]
+  ],
+  "components/DragDropOverlay.svelte": [
+   [
+    "text",
+    "把 mod 文件拖到这里"
+   ],
+   [
+    "text",
+    "拖入 ZIP、TAR、TAR.GZ 或 RAR 文件即可安装 mod"
+   ],
+   [
+    "text",
+    "正在安装 mod…"
+   ],
+   [
+    "aria-label",
+    "mod 文件拖放区"
+   ]
+  ],
+  "components/LaunchAlertBox.svelte": [
+   [
+    "text",
+    "Steam 没有运行，确定继续吗？"
+   ],
+   [
+    "text",
+    "Steam 仍未运行！"
+   ]
+  ],
+  "components/LovelyMissingPopup.svelte": [
+   [
+    "text",
+    "未检测到 Lovely"
+   ],
+   [
+    "text",
+    "未检测到 Lovely 注入器。mod 需要 Lovely 才能加载。"
+   ],
+   [
+    "text",
+    "Windows Defender 可能会删掉注入器 DLL。要避免这种情况："
+   ],
+   [
+    "text",
+    "打开 Windows 安全中心 → 病毒和威胁防护 → 管理设置。"
+   ],
+   [
+    "text",
+    "临时关闭实时保护（Windows 稍后会自动重新开启）。"
+   ],
+   [
+    "text",
+    "把 Balatro 游戏目录加入排除项。"
+   ],
+   [
+    "text",
+    "复制 Balatro 路径"
+   ]
+  ],
+  "components/PathSelector.svelte": [
+   [
+    "text",
+    "在 Linux 上必须通过 Steam 启动 Balatro。点击下方设置 Steam 路径。"
+   ]
+  ],
+  "components/RecoveryScreen.svelte": [
+   [
+    "text",
+    "Balatro Mod 管理器加载失败，通常是旧版本残留的缓存数据导致的。"
+   ],
+   [
+    "text",
+    "重置失败。请关闭程序，手动删除配置目录下的 Balatro 文件夹。"
+   ],
+   [
+    "text",
+    "已安装的 mod 不受影响，只会清掉缓存的目录数据和缩略图。"
+   ]
+  ],
+  "components/ReportIssue.svelte": [
+   [
+    "text",
+    "报告会包含 mod 管理器的日志和最基本的硬件信息，用于排查问题。"
+   ]
+  ],
+  "components/RequiresPopup.svelte": [
+   [
+    "text",
+    "此 mod 需要以下尚未安装的依赖："
+   ]
+  ],
+  "components/RestoreBackupPopup.svelte": [
+   [
+    "text",
+    "恢复前会自动备份你当前的 mod。"
+   ]
+  ],
+  "components/SecurityPopup.svelte": [
+   [
+    "text",
+    "mod 由第三方开发者制作和维护。虽然目录经过整理，但我们无法保证它们的安全性。请只在你信任来源的情况下安装。"
+   ]
+  ],
+  "components/UpdateAvailablePopup.svelte": [
+   [
+    "text",
+    "Balatro Mod Manager 有新版本可用。"
+   ]
+  ],
+  "components/viewblock/About.svelte": [
+   [
+    "text",
+    "关于 Balatro Mod Manager"
+   ],
+   [
+    "text",
+    "BMM 是什么？"
+   ],
+   [
+    "text",
+    "轻松安装与管理 mod"
+   ],
+   [
+    "text",
+    "mod 兼容性检查"
+   ],
+   [
+    "text",
+    "访问 Wiki"
+   ],
+   [
+    "text",
+    "在 Ko-fi 上支持作者"
+   ],
+   [
+    "text",
+    "当前版本：v0.4.1"
+   ],
+   [
+    "text",
+    "Efe/Skyline — BMM 作者"
+   ]
+  ],
+  "components/viewblock/LocalModCard.svelte": [
+   [
+    "title",
+    "打开 mod 目录"
+   ],
+   [
+    "title",
+    "移除 mod"
+   ],
+   [
+    "title",
+    "打开 mod 目录"
+   ],
+   [
+    "title",
+    "移除 mod"
+   ]
+  ],
+  "components/viewblock/ModCard.svelte": [
+   [
+    "title",
+    "此 mod 已从远程目录移除，但仍安装在本地，随时可以卸载。"
+   ],
+   [
+    "title",
+    "移除 mod"
+   ]
+  ],
+  "components/viewblock/ModView.svelte": [
+   [
+    "title",
+    "移除 mod"
+   ]
+  ],
+  "components/viewblock/Mods.svelte": [
+   [
+    "text",
+    "这个合集还没有 mod。"
+   ],
+   [
+    "text",
+    "选择一个合集查看其中的 mod。"
+   ],
+   [
+    "text",
+    "未加载到目录 mod。"
+   ],
+   [
+    "text",
+    "本地 mod"
+   ],
+   [
+    "text",
+    "本地 mod"
+   ],
+   [
+    "text",
+    "还没有安装任何 mod。"
+   ],
+   [
+    "title",
+    "打开 mod 文件夹"
+   ],
+   [
+    "title",
+    "打开 mod 文件夹"
+   ]
+  ],
+  "components/viewblock/SearchView.svelte": [
+   [
+    "placeholder",
+    "搜索 mod…（作者或标题）"
+   ]
+  ],
+  "components/viewblock/Settings.svelte": [
+   [
+    "text",
+    "打开系统里存放 mod 的文件夹。"
+   ],
+   [
+    "text",
+    "启用一个隐藏的 Lovely 助手，在 mod 加载前做兼容性检查。"
+   ],
+   [
+    "text",
+    "Linux Steam 启动命令："
+   ],
+   [
+    "text",
+    "1. 在 Steam 库里右键 Balatro → 属性。"
+   ],
+   [
+    "text",
+    "3. 粘贴上面那行 WINEDLLOVERRIDES 命令。"
+   ],
+   [
+    "text",
+    "调整 mod 卡片的显示大小。卡片越小，每行能放越多。"
+   ],
+   [
+    "text",
+    "启用 Discord 状态显示"
+   ],
+   [
+    "text",
+    "在 Discord 中显示你的 Balatro 动态，包括当前状态和 mod 管理器使用情况。"
+   ],
+   [
+    "text",
+    "帮助改进 BMM。不会收集个人数据，数据存放在我们自己的服务器上，随时可以关闭。"
+   ],
+   [
+    "text",
+    "启用 Lovely 控制台"
+   ],
+   [
+    "title",
+    "打开 mod 文件夹"
+   ],
+   [
+    "alt",
+    "在 Steam 库中打开 Balatro 属性"
+   ],
+   [
+    "alt",
+    "Steam 启动选项菜单"
+   ],
+   [
+    "alt",
+    "设置 WINEDLLOVERRIDES 启动选项"
+   ],
+   [
+    "placeholder",
+    "Linux 前缀（例如 proton、protontricks-launch）"
+   ],
+   [
+    "title",
+    "更新 Linux 前缀"
+   ]
+  ],
+  "components/viewblock/SubmitMod.svelte": [
+   [
+    "text",
+    "投稿 mod"
+   ],
+   [
+    "text",
+    "想让你的 mod 出现在管理器里？投稿助手会带你一步步把它加进 mod 目录，不用碰 git，也不用手写配置。"
+   ],
+   [
+    "text",
+    "填写你的 mod 信息（名称、作者、仓库地址等）。"
+   ],
+   [
+    "text",
+    "助手会帮你准备好 mod 目录的投稿内容。"
+   ],
+   [
+    "text",
+    "维护者审核通过后，你的 mod 就会出现在 BMM 里。"
+   ],
+   [
+    "text",
+    "查看 mod 目录仓库"
+   ]
+  ],
+  "routes/+page.svelte": [
+   [
+    "text",
+    "欢迎使用 Balatro Mod 管理器"
+   ]
+  ],
+  "routes/main/+page.svelte": [
+   [
+    "text",
+    "Balatro Mod 管理器"
+   ]
+  ]
+ }
+}

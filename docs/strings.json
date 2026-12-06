@@ -1,0 +1,806 @@
+{
+ "unique": [
+  "1. Right-click Balatro → Properties.",
+  "2. Find the Launch Options field.",
+  "3. Paste the WINEDLLOVERRIDES line.",
+  "A newer version of Balatro Mod Manager is available.",
+  "About Balatro Mod Manager",
+  "Add a folder exclusion for the Balatro directory.",
+  "Add to collection",
+  "Adjust how large mod cards render. Smaller cards fit more per row.",
+  "All required dependencies seem to be installed.",
+  "Automatic game path detection",
+  "Backup Name",
+  "Balatro Mod Manager",
+  "Balatro Mod Manager couldn't finish loading. This is usually caused by stale cached data from a previous version.",
+  "Brief summary",
+  "Cache cleared. Reloading…",
+  "Card Size",
+  "Card size",
+  "Clean, pixel-perfect interface",
+  "Clear search",
+  "Clear selection",
+  "Close image preview",
+  "Collection name",
+  "Compatibility Helper (Experimental)",
+  "Copy Balatro Path",
+  "Create Backup",
+  "Create a backup to save your current mods configuration.",
+  "Create from active",
+  "Current version: v0.4.1",
+  "Delete Backup?",
+  "Developer Options",
+  "Download Anyway",
+  "Drop Mod Files Here",
+  "Drop ZIP, TAR, TAR.GZ, or RAR files to install mods",
+  "Drop zone for mod files",
+  "Easy mod installation and management",
+  "Efe/Skyline - The Creator of BMM",
+  "Enable Background Animation",
+  "Enable Dark Mode",
+  "Enable Discord Rich Presence",
+  "Enable Lovely Console",
+  "Enable or disable the animated background. Disabling may improve performance on low-end devices.",
+  "Enables a hidden Lovely helper that runs compatibility checks before mods load.",
+  "Error details",
+  "Fill in your mod's details (name, author, repository, etc.).",
+  "Game Path",
+  "Get Official",
+  "Give your backup a name (optional). If left empty, it will be labeled as \"Manual backup\".",
+  "Helps improve BMM. No personal data is collected. Self-hosted on our own server. Can be turned off at any time.",
+  "How it works",
+  "Import collection",
+  "In Catalog",
+  "Install official version",
+  "Installed mods stay intact. Only cached catalog data and thumbnails are removed.",
+  "Installing mod...",
+  "It's recommended to install these first.",
+  "Last cleanup:",
+  "Linux Steam launch:",
+  "Linux prefix (e.g. proton, protontricks-launch)",
+  "Loading backups...",
+  "Loading description...",
+  "Loading search…",
+  "Loading versions...",
+  "Local Mods",
+  "Lovely Not Detected",
+  "Mod compatibility checking",
+  "Mods are created and maintained by third-party developers. While the index is curated, we cannot guarantee their safety. Please install only if you trust the source.",
+  "My backup (optional)",
+  "New collection name",
+  "No backups yet.",
+  "No catalog mods loaded.",
+  "No collections yet.",
+  "No collections yet. Create one to get started.",
+  "No installed mods.",
+  "No versions available",
+  "On Linux, Balatro must be launched via Steam. Click below to set the Steam path.",
+  "Open Balatro properties from Steam library",
+  "Open Mods Folder",
+  "Open Submission Helper",
+  "Open Windows Security → Virus & threat protection → Manage settings.",
+  "Open mod directory",
+  "Open mods folder",
+  "Open step 1 help image",
+  "Open step 2 help image",
+  "Open step 3 help image",
+  "Open the Submission Helper in your browser.",
+  "Open the folder where mods are stored on your system.",
+  "Opens in your default browser.",
+  "Paste a collection code.",
+  "Read Submission Rules",
+  "Read the submission rules.",
+  "Reload only",
+  "Remove Mod",
+  "Removed from index",
+  "Report an issue",
+  "Reporting the issue failed.",
+  "Required Dependencies",
+  "Reset failed. Try closing the app and deleting the Balatro folder under your config directory manually.",
+  "Restore Backup?",
+  "Scroll to Add or remove exclusions and confirm if prompted.",
+  "Search mods... (Author or Title)",
+  "Security Notice",
+  "Select Balatro Path",
+  "Select a collection to view its mods.",
+  "Select launch mode",
+  "Select options",
+  "Select version",
+  "Send anonymous usage data",
+  "Set WINEDLLOVERRIDES launch options",
+  "Show your Balatro activity in Discord. Displays your current status and mod manager usage.",
+  "Something went wrong",
+  "Status Page",
+  "Steam is not running. Are you sure?",
+  "Steam is still not running!",
+  "Steam launch options menu",
+  "Submit a Mod",
+  "Support on Ko-fi",
+  "Synchronize database with filesystem state",
+  "Temporarily disable Real-time protection (Windows re-enables it automatically later).",
+  "The Lovely injector was not detected. Mods require Lovely to load.",
+  "The helper prepares a submission to the mod index for you.",
+  "The maintainers review it, then your mod shows up in BMM.",
+  "The report will contain logs from the mod manager and minimal hardware information to assist with troubleshooting.",
+  "This action cannot be undone.",
+  "This collection has no mods yet.",
+  "This mod requires the following missing dependencies:",
+  "This mod was removed from the remote index. It is still installed locally and can be uninstalled at any time.",
+  "Uninstall selected mods",
+  "Update Available",
+  "Update Linux prefix",
+  "Use a darker palette across the UI for low-light environments.",
+  "View Mod Index Repo",
+  "Visit Wiki",
+  "Want to see your mod in the manager? The Submission Helper walks you through adding it to the mod index, so you don't have to touch git or write any config by hand.",
+  "Welcome to Balatro Mod Manager",
+  "What happened? Steps to reproduce, expected vs actual behavior, etc.",
+  "What is BMM?",
+  "Where is Balatro?",
+  "Windows Defender may remove the injector DLL. To prevent this:",
+  "Would you like to copy the log to your clipboard?",
+  "Your current mods will be backed up automatically before restoring."
+ ],
+ "per_file": {
+  "components/BackupsPanel.svelte": [
+   [
+    "text",
+    "Loading backups..."
+   ],
+   [
+    "text",
+    "No backups yet."
+   ],
+   [
+    "text",
+    "Create a backup to save your current mods configuration."
+   ]
+  ],
+  "components/BalatroPicker.svelte": [
+   [
+    "text",
+    "Where is Balatro?"
+   ],
+   [
+    "text",
+    "Select Balatro Path"
+   ]
+  ],
+  "components/BulkActionBar.svelte": [
+   [
+    "title",
+    "Select options"
+   ],
+   [
+    "title",
+    "Clear selection"
+   ],
+   [
+    "title",
+    "Uninstall selected mods"
+   ]
+  ],
+  "components/CollectionImportPopup.svelte": [
+   [
+    "text",
+    "Import collection"
+   ],
+   [
+    "text",
+    "Paste a collection code."
+   ]
+  ],
+  "components/CollectionPicker.svelte": [
+   [
+    "text",
+    "Add to collection"
+   ],
+   [
+    "text",
+    "No collections yet."
+   ],
+   [
+    "placeholder",
+    "New collection name"
+   ]
+  ],
+  "components/CreateBackupModal.svelte": [
+   [
+    "text",
+    "Create Backup"
+   ],
+   [
+    "text",
+    "Give your backup a name (optional). If left empty, it will be labeled as \"Manual backup\"."
+   ],
+   [
+    "text",
+    "Backup Name"
+   ],
+   [
+    "placeholder",
+    "My backup (optional)"
+   ]
+  ],
+  "components/DeleteBackupPopup.svelte": [
+   [
+    "text",
+    "Delete Backup?"
+   ],
+   [
+    "text",
+    "This action cannot be undone."
+   ]
+  ],
+  "components/DragDropOverlay.svelte": [
+   [
+    "text",
+    "Drop Mod Files Here"
+   ],
+   [
+    "text",
+    "Drop ZIP, TAR, TAR.GZ, or RAR files to install mods"
+   ],
+   [
+    "text",
+    "Installing mod..."
+   ],
+   [
+    "aria-label",
+    "Drop zone for mod files"
+   ]
+  ],
+  "components/LaunchAlertBox.svelte": [
+   [
+    "text",
+    "Steam is not running. Are you sure?"
+   ],
+   [
+    "text",
+    "Steam is still not running!"
+   ]
+  ],
+  "components/LaunchButton.svelte": [
+   [
+    "aria-label",
+    "Select launch mode"
+   ]
+  ],
+  "components/LovelyMissingPopup.svelte": [
+   [
+    "text",
+    "Lovely Not Detected"
+   ],
+   [
+    "text",
+    "The Lovely injector was not detected. Mods require Lovely to load."
+   ],
+   [
+    "text",
+    "Windows Defender may remove the injector DLL. To prevent this:"
+   ],
+   [
+    "text",
+    "Open Windows Security → Virus & threat protection → Manage settings."
+   ],
+   [
+    "text",
+    "Temporarily disable Real-time protection (Windows re-enables it automatically later)."
+   ],
+   [
+    "text",
+    "Scroll to Add or remove exclusions and confirm if prompted."
+   ],
+   [
+    "text",
+    "Add a folder exclusion for the Balatro directory."
+   ],
+   [
+    "text",
+    "Copy Balatro Path"
+   ]
+  ],
+  "components/PathSelector.svelte": [
+   [
+    "text",
+    "On Linux, Balatro must be launched via Steam. Click below to set the Steam path."
+   ]
+  ],
+  "components/RecoveryScreen.svelte": [
+   [
+    "text",
+    "Something went wrong"
+   ],
+   [
+    "text",
+    "Balatro Mod Manager couldn't finish loading. This is usually caused by stale cached data from a previous version."
+   ],
+   [
+    "text",
+    "Error details"
+   ],
+   [
+    "text",
+    "Reload only"
+   ],
+   [
+    "text",
+    "Cache cleared. Reloading…"
+   ],
+   [
+    "text",
+    "Reset failed. Try closing the app and deleting the Balatro folder under your config directory manually."
+   ],
+   [
+    "text",
+    "Installed mods stay intact. Only cached catalog data and thumbnails are removed."
+   ]
+  ],
+  "components/ReportIssue.svelte": [
+   [
+    "text",
+    "Report an issue"
+   ],
+   [
+    "text",
+    "The report will contain logs from the mod manager and minimal hardware information to assist with troubleshooting."
+   ],
+   [
+    "text",
+    "Reporting the issue failed."
+   ],
+   [
+    "text",
+    "Would you like to copy the log to your clipboard?"
+   ],
+   [
+    "aria-label",
+    "Report an issue"
+   ],
+   [
+    "placeholder",
+    "Brief summary"
+   ],
+   [
+    "placeholder",
+    "What happened? Steps to reproduce, expected vs actual behavior, etc."
+   ]
+  ],
+  "components/RequiresPopup.svelte": [
+   [
+    "text",
+    "Required Dependencies"
+   ],
+   [
+    "text",
+    "This mod requires the following missing dependencies:"
+   ],
+   [
+    "text",
+    "It's recommended to install these first."
+   ],
+   [
+    "text",
+    "All required dependencies seem to be installed."
+   ],
+   [
+    "text",
+    "Download Anyway"
+   ]
+  ],
+  "components/RestoreBackupPopup.svelte": [
+   [
+    "text",
+    "Restore Backup?"
+   ],
+   [
+    "text",
+    "Your current mods will be backed up automatically before restoring."
+   ]
+  ],
+  "components/SecurityPopup.svelte": [
+   [
+    "text",
+    "Security Notice"
+   ],
+   [
+    "text",
+    "Mods are created and maintained by third-party developers. While the index is curated, we cannot guarantee their safety. Please install only if you trust the source."
+   ]
+  ],
+  "components/UpdateAvailablePopup.svelte": [
+   [
+    "text",
+    "Update Available"
+   ],
+   [
+    "text",
+    "A newer version of Balatro Mod Manager is available."
+   ]
+  ],
+  "components/viewblock/About.svelte": [
+   [
+    "text",
+    "About Balatro Mod Manager"
+   ],
+   [
+    "text",
+    "What is BMM?"
+   ],
+   [
+    "text",
+    "Easy mod installation and management"
+   ],
+   [
+    "text",
+    "Automatic game path detection"
+   ],
+   [
+    "text",
+    "Mod compatibility checking"
+   ],
+   [
+    "text",
+    "Clean, pixel-perfect interface"
+   ],
+   [
+    "text",
+    "Visit Wiki"
+   ],
+   [
+    "text",
+    "Status Page"
+   ],
+   [
+    "text",
+    "Support on Ko-fi"
+   ],
+   [
+    "text",
+    "Current version: v0.4.1"
+   ],
+   [
+    "text",
+    "Efe/Skyline - The Creator of BMM"
+   ]
+  ],
+  "components/viewblock/LocalModCard.svelte": [
+   [
+    "text",
+    "In Catalog"
+   ],
+   [
+    "text",
+    "Get Official"
+   ],
+   [
+    "title",
+    "Open mod directory"
+   ],
+   [
+    "title",
+    "Install official version"
+   ],
+   [
+    "title",
+    "Remove Mod"
+   ],
+   [
+    "title",
+    "Open mod directory"
+   ],
+   [
+    "title",
+    "Remove Mod"
+   ]
+  ],
+  "components/viewblock/ModCard.svelte": [
+   [
+    "text",
+    "Removed from index"
+   ],
+   [
+    "title",
+    "This mod was removed from the remote index. It is still installed locally and can be uninstalled at any time."
+   ],
+   [
+    "title",
+    "Remove Mod"
+   ],
+   [
+    "title",
+    "Add to collection"
+   ]
+  ],
+  "components/viewblock/ModView.svelte": [
+   [
+    "text",
+    "Loading versions..."
+   ],
+   [
+    "text",
+    "No versions available"
+   ],
+   [
+    "text",
+    "Loading versions..."
+   ],
+   [
+    "text",
+    "No versions available"
+   ],
+   [
+    "text",
+    "Loading description..."
+   ],
+   [
+    "title",
+    "Remove Mod"
+   ],
+   [
+    "placeholder",
+    "Select version"
+   ],
+   [
+    "placeholder",
+    "Select version"
+   ]
+  ],
+  "components/viewblock/Mods.svelte": [
+   [
+    "text",
+    "Loading search…"
+   ],
+   [
+    "text",
+    "Create from active"
+   ],
+   [
+    "text",
+    "No collections yet. Create one to get started."
+   ],
+   [
+    "text",
+    "This collection has no mods yet."
+   ],
+   [
+    "text",
+    "Select a collection to view its mods."
+   ],
+   [
+    "text",
+    "No catalog mods loaded."
+   ],
+   [
+    "text",
+    "Local Mods"
+   ],
+   [
+    "text",
+    "Local Mods"
+   ],
+   [
+    "text",
+    "No installed mods."
+   ],
+   [
+    "placeholder",
+    "Collection name"
+   ],
+   [
+    "title",
+    "Open Mods Folder"
+   ],
+   [
+    "title",
+    "Clear search"
+   ],
+   [
+    "title",
+    "Open mods folder"
+   ]
+  ],
+  "components/viewblock/SearchView.svelte": [
+   [
+    "placeholder",
+    "Search mods... (Author or Title)"
+   ]
+  ],
+  "components/viewblock/Settings.svelte": [
+   [
+    "text",
+    "Game Path"
+   ],
+   [
+    "text",
+    "Open the folder where mods are stored on your system."
+   ],
+   [
+    "text",
+    "Compatibility Helper (Experimental)"
+   ],
+   [
+    "text",
+    "Enables a hidden Lovely helper that runs compatibility checks before mods load."
+   ],
+   [
+    "text",
+    "Last cleanup:"
+   ],
+   [
+    "text",
+    "Linux Steam launch:"
+   ],
+   [
+    "text",
+    "1. Right-click Balatro → Properties."
+   ],
+   [
+    "text",
+    "2. Find the Launch Options field."
+   ],
+   [
+    "text",
+    "3. Paste the WINEDLLOVERRIDES line."
+   ],
+   [
+    "text",
+    "Enable Dark Mode"
+   ],
+   [
+    "text",
+    "Use a darker palette across the UI for low-light environments."
+   ],
+   [
+    "text",
+    "Enable Background Animation"
+   ],
+   [
+    "text",
+    "Enable or disable the animated background. Disabling may improve performance on low-end devices."
+   ],
+   [
+    "text",
+    "Card Size"
+   ],
+   [
+    "text",
+    "Adjust how large mod cards render. Smaller cards fit more per row."
+   ],
+   [
+    "text",
+    "Enable Discord Rich Presence"
+   ],
+   [
+    "text",
+    "Show your Balatro activity in Discord. Displays your current status and mod manager usage."
+   ],
+   [
+    "text",
+    "Send anonymous usage data"
+   ],
+   [
+    "text",
+    "Helps improve BMM. No personal data is collected. Self-hosted on our own server. Can be turned off at any time."
+   ],
+   [
+    "text",
+    "Developer Options"
+   ],
+   [
+    "text",
+    "Enable Lovely Console"
+   ],
+   [
+    "title",
+    "Open mods folder"
+   ],
+   [
+    "title",
+    "Synchronize database with filesystem state"
+   ],
+   [
+    "aria-label",
+    "Open step 1 help image"
+   ],
+   [
+    "alt",
+    "Open Balatro properties from Steam library"
+   ],
+   [
+    "aria-label",
+    "Open step 2 help image"
+   ],
+   [
+    "alt",
+    "Steam launch options menu"
+   ],
+   [
+    "aria-label",
+    "Open step 3 help image"
+   ],
+   [
+    "alt",
+    "Set WINEDLLOVERRIDES launch options"
+   ],
+   [
+    "aria-label",
+    "Close image preview"
+   ],
+   [
+    "placeholder",
+    "Linux prefix (e.g. proton, protontricks-launch)"
+   ],
+   [
+    "title",
+    "Update Linux prefix"
+   ],
+   [
+    "aria-label",
+    "Card size"
+   ]
+  ],
+  "components/viewblock/SubmitMod.svelte": [
+   [
+    "text",
+    "Submit a Mod"
+   ],
+   [
+    "text",
+    "Want to see your mod in the manager? The Submission Helper walks you through adding it to the mod index, so you don't have to touch git or write any config by hand."
+   ],
+   [
+    "text",
+    "How it works"
+   ],
+   [
+    "text",
+    "Read the submission rules."
+   ],
+   [
+    "text",
+    "Open the Submission Helper in your browser."
+   ],
+   [
+    "text",
+    "Fill in your mod's details (name, author, repository, etc.)."
+   ],
+   [
+    "text",
+    "The helper prepares a submission to the mod index for you."
+   ],
+   [
+    "text",
+    "The maintainers review it, then your mod shows up in BMM."
+   ],
+   [
+    "text",
+    "Read Submission Rules"
+   ],
+   [
+    "text",
+    "Open Submission Helper"
+   ],
+   [
+    "text",
+    "View Mod Index Repo"
+   ],
+   [
+    "text",
+    "Opens in your default browser."
+   ]
+  ],
+  "routes/+page.svelte": [
+   [
+    "text",
+    "Welcome to Balatro Mod Manager"
+   ]
+  ],
+  "routes/main/+page.svelte": [
+   [
+    "text",
+    "Balatro Mod Manager"
+   ]
+  ]
+ }
+}
